@@ -21,3 +21,25 @@
 @keyframes flow-travel{0%{transform:translateY(0);opacity:0}8%{opacity:1}88%{opacity:1}100%{transform:translateY(164px);opacity:0}}@keyframes node-pulse{0%,100%{box-shadow:0 0 0 0 #8c9eff00}50%{box-shadow:0 0 0 5px #8c9eff0d}}@keyframes core-glow{0%,100%{filter:drop-shadow(0 0 0 #aabaff00)}50%{filter:drop-shadow(0 0 8px #aabaff45)}}@keyframes message-in{to{opacity:1;transform:translateY(0)}}@keyframes state-pulse{50%{opacity:.55}}@keyframes review-progress{to{transform:scaleX(1)}}
 @media(max-width:650px){.timeline-line{left:36px}.arch-node>span,.arch-core>span{animation:none}.architecture .arch-lines .flow-line{animation-duration:8s}.project:hover .mock{transform:none}.nav-indicator{display:none}.sms-mock{min-height:230px}}
 @media(prefers-reduced-motion:reduce){.scroll-progress{display:none}.hero-word{will-change:auto}.arch-node>span,.arch-core>span,.arch-lines .flow-line,.project.is-visible .wave span,.project.is-visible .sms-bubble,.project.is-visible .flow-step.active .step-state,.project.is-visible .clinical-mock .score-row:after,.project.is-visible .flow-list:after{animation:none!important;transition:none!important}.sms-bubble{opacity:1;transform:none}}
+
+/* Portfolio refinement: stronger type scale, readable proof points, and clearer surfaces. */
+:root{--bg:#090b11;--panel:#111722;--card:#151d29;--text:#f6f7fb;--muted:#b1b9c8;--line:rgba(190,202,230,.14)}
+.hero h1,.section-heading h2,.about-grid h2,.contact-grid h2{letter-spacing:-.055em;text-wrap:balance}
+.hero-lede,.about-grid>div>p,.section-heading>p,.project-desc,.job li,.process-step p{color:#b9c1cf;font-size:clamp(14px,1.15vw,16px);line-height:1.75}
+.section-kicker,.project-type,.hero-meta,.scroll-cue{font-size:11px;letter-spacing:.09em}
+.about-section,.experience-section,.stack-section{padding-top:112px;padding-bottom:108px}
+.proof-strip{background:linear-gradient(120deg,#151c28,#10151e);border-color:rgba(190,202,230,.16);box-shadow:0 18px 48px #0003}
+.proof-strip>div{min-height:112px;justify-content:center;padding:22px 26px}
+.proof-strip b{font:600 clamp(23px,2.2vw,30px)/1.1 'Manrope',sans-serif;letter-spacing:-.045em;color:#f0f2fa}
+.proof-strip span{font:500 13px/1.45 'DM Sans',sans-serif;color:#b9c1cf;letter-spacing:0}
+.project{background:linear-gradient(135deg,#141b27,#10151e);border-color:rgba(190,202,230,.15);box-shadow:0 18px 50px #0002}
+.project:hover{border-color:#9aaaff80;box-shadow:0 24px 60px #0004}
+.project-copy h3{font-size:clamp(23px,2vw,29px)}
+.project-desc{font-size:14px;line-height:1.7}
+.project-metrics b{font:600 16px/1.2 'Manrope',sans-serif;color:#f2f4fa}
+.project-metrics span{font:500 11px/1.4 'DM Sans',sans-serif;color:#aeb7c6}
+.mock{background:linear-gradient(145deg,#121a27,#0e131c);border-color:#aebcff38;box-shadow:0 22px 54px #0008}
+.mock-top,.visual-index,.mock-code{font-size:9px;color:#aeb8cb}
+.review-main{font-size:10px}.citation{font-size:9px}.citation p{font-size:10px;line-height:1.5}
+.button:focus-visible,.nav-links a:focus-visible{outline:2px solid #a9b7ff;outline-offset:3px}
+@media(max-width:650px){.about-section,.experience-section,.stack-section{padding-top:80px;padding-bottom:78px}.proof-strip>div{min-height:96px;padding:16px}.proof-strip b{font-size:22px}.proof-strip span{font-size:12px}.project-desc{font-size:13px}.project-metrics span{font-size:10px}}
